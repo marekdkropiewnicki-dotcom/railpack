@@ -7,10 +7,10 @@ settings:
 dependencies:
   '@react-router/node':
     specifier: ^7.9.4
-    version: 7.9.4(react-router@7.12.0)(typescript@5.8.3)
+    version: 7.9.4(react-router@7.15.1)(typescript@5.8.3)
   '@react-router/serve':
     specifier: ^7.7.1
-    version: 7.7.1(react-router@7.12.0)(typescript@5.8.3)
+    version: 7.7.1(react-router@7.15.1)(typescript@5.8.3)
   isbot:
     specifier: ^5.1.27
     version: 5.1.27
@@ -21,13 +21,13 @@ dependencies:
     specifier: ^19.1.0
     version: 19.1.0(react@19.1.0)
   react-router:
-    specifier: ^7.12.0
-    version: 7.12.0(react-dom@19.1.0)(react@19.1.0)
+    specifier: ^7.15.1
+    version: 7.15.1(react-dom@19.1.0)(react@19.1.0)
 
 devDependencies:
   '@react-router/dev':
     specifier: ^7.7.1
-    version: 7.7.1(@react-router/serve@7.7.1)(@types/node@20.0.0)(react-router@7.12.0)(typescript@5.8.3)(vite@8.0.8)
+    version: 7.7.1(@react-router/serve@7.7.1)(@types/node@20.0.0)(react-router@7.15.1)(typescript@5.8.3)(vite@8.0.8)
   '@tailwindcss/vite':
     specifier: ^4.1.4
     version: 4.1.4(vite@8.0.8)
@@ -686,8 +686,8 @@ packages:
   /@mjackson/node-fetch-server@0.2.0:
     resolution: {integrity: sha512-EMlH1e30yzmTpGLQjlFmaDAjyOeZhng1/XCd7DExR8PNAnG/G1tyruZxEoUe11ClnwGhGrtsdnyyUx1frSzjng==}
 
-  /@napi-rs/wasm-runtime@1.1.4(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2):
-    resolution: {integrity: sha512-3NQNNgA1YSlJb/kMH1ildASP9HW7/7kYnRI2szWJaofaS1hWmbGI4H+d3+22aGzXXN9IJ+n+GiFVcGipJP18ow==}
+  /@napi-rs/wasm-runtime@1.1.5(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2):
+    resolution: {integrity: sha512-AWPoBRJ9tsnVhor4sjO7rkni+7p+2IAEFj6cx06UgP10jkQHqay/36uRV/bFkgrh18D9vb4cr8Q0Pthskgzy+Q==}
     requiresBuild: true
     peerDependencies:
       '@emnapi/core': ^1.7.1
@@ -695,7 +695,7 @@ packages:
     dependencies:
       '@emnapi/core': 1.9.2
       '@emnapi/runtime': 1.9.2
-      '@tybys/wasm-util': 0.10.1
+      '@tybys/wasm-util': 0.10.2
     dev: true
     optional: true
 
@@ -748,7 +748,7 @@ packages:
     dev: true
     optional: true
 
-  /@react-router/dev@7.7.1(@react-router/serve@7.7.1)(@types/node@20.0.0)(react-router@7.12.0)(typescript@5.8.3)(vite@8.0.8):
+  /@react-router/dev@7.7.1(@react-router/serve@7.7.1)(@types/node@20.0.0)(react-router@7.15.1)(typescript@5.8.3)(vite@8.0.8):
     resolution: {integrity: sha512-ByfgHmAyfx/JQYN/QwUx1sFJlBA5Z3HQAZ638wHSb+m6khWtHqSaKCvPqQh1P00wdEAeV3tX5L1aUM/ceCF6+w==}
     engines: {node: '>=20.0.0'}
     hasBin: true
@@ -774,8 +774,8 @@ packages:
       '@babel/traverse': 7.28.3
       '@babel/types': 7.28.2
       '@npmcli/package-json': 4.0.1
-      '@react-router/node': 7.7.1(react-router@7.12.0)(typescript@5.8.3)
-      '@react-router/serve': 7.7.1(react-router@7.12.0)(typescript@5.8.3)
+      '@react-router/node': 7.7.1(react-router@7.15.1)(typescript@5.8.3)
+      '@react-router/serve': 7.7.1(react-router@7.15.1)(typescript@5.8.3)
       arg: 5.0.2
       babel-dead-code-elimination: 1.0.10
       chokidar: 4.0.3
@@ -789,7 +789,7 @@ packages:
       picocolors: 1.1.1
       prettier: 3.6.2
       react-refresh: 0.14.2
-      react-router: 7.12.0(react-dom@19.1.0)(react@19.1.0)
+      react-router: 7.15.1(react-dom@19.1.0)(react@19.1.0)
       semver: 7.7.2
       set-cookie-parser: 2.7.1
       tinyglobby: 0.2.14
@@ -814,7 +814,7 @@ packages:
       - yaml
     dev: true
 
-  /@react-router/express@7.7.1(express@4.21.2)(react-router@7.12.0)(typescript@5.8.3):
+  /@react-router/express@7.7.1(express@4.21.2)(react-router@7.15.1)(typescript@5.8.3):
     resolution: {integrity: sha512-OEZwIM7i/KPSDjwVRg3LqeNIwG41U+SeFOwMjhZRFfyrnwghHfvWsDajf73r4ccMh+RRHcP1GIN6VSU3XZk7MA==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
@@ -825,12 +825,12 @@ packages:
       typescript:
         optional: true
     dependencies:
-      '@react-router/node': 7.7.1(react-router@7.12.0)(typescript@5.8.3)
+      '@react-router/node': 7.7.1(react-router@7.15.1)(typescript@5.8.3)
       express: 4.21.2
-      react-router: 7.12.0(react-dom@19.1.0)(react@19.1.0)
+      react-router: 7.15.1(react-dom@19.1.0)(react@19.1.0)
       typescript: 5.8.3
 
-  /@react-router/node@7.7.1(react-router@7.12.0)(typescript@5.8.3):
+  /@react-router/node@7.7.1(react-router@7.15.1)(typescript@5.8.3):
     resolution: {integrity: sha512-EHd6PEcw2nmcJmcYTPA0MmRWSqOaJ/meycfCp0ADA9T/6b7+fUHfr9XcNyf7UeZtYwu4zGyuYfPmLU5ic6Ugyg==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
@@ -841,10 +841,10 @@ packages:
         optional: true
     dependencies:
       '@mjackson/node-fetch-server': 0.2.0
-      react-router: 7.12.0(react-dom@19.1.0)(react@19.1.0)
+      react-router: 7.15.1(react-dom@19.1.0)(react@19.1.0)
       typescript: 5.8.3
 
-  /@react-router/node@7.9.4(react-router@7.12.0)(typescript@5.8.3):
+  /@react-router/node@7.9.4(react-router@7.15.1)(typescript@5.8.3):
     resolution: {integrity: sha512-sdeDNRaqAB71BR2hPlhcQbPbrXh8uGJUjLVc+NpRiPsQbv6B8UvIucN4IX9YGVJkw3UxVQBn2vPSwxACAck32Q==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
@@ -855,24 +855,24 @@ packages:
         optional: true
     dependencies:
       '@mjackson/node-fetch-server': 0.2.0
-      react-router: 7.12.0(react-dom@19.1.0)(react@19.1.0)
+      react-router: 7.15.1(react-dom@19.1.0)(react@19.1.0)
       typescript: 5.8.3
     dev: false
 
-  /@react-router/serve@7.7.1(react-router@7.12.0)(typescript@5.8.3):
+  /@react-router/serve@7.7.1(react-router@7.15.1)(typescript@5.8.3):
     resolution: {integrity: sha512-LyAiX+oI+6O6j2xWPUoKW+cgayUf3USBosSMv73Jtwi99XUhSDu2MUhM+BB+AbrYRubauZ83QpZTROiXoaf8jA==}
     engines: {node: '>=20.0.0'}
     hasBin: true
     peerDependencies:
       react-router: 7.7.1
     dependencies:
-      '@react-router/express': 7.7.1(express@4.21.2)(react-router@7.12.0)(typescript@5.8.3)
-      '@react-router/node': 7.7.1(react-router@7.12.0)(typescript@5.8.3)
+      '@react-router/express': 7.7.1(express@4.21.2)(react-router@7.15.1)(typescript@5.8.3)
+      '@react-router/node': 7.7.1(react-router@7.15.1)(typescript@5.8.3)
       compression: 1.8.1
       express: 4.21.2
       get-port: 5.1.1
       morgan: 1.10.1
-      react-router: 7.12.0(react-dom@19.1.0)(react@19.1.0)
+      react-router: 7.15.1(react-dom@19.1.0)(react@19.1.0)
       source-map-support: 0.5.21
     transitivePeerDependencies:
       - supports-color
@@ -994,7 +994,7 @@ packages:
     dependencies:
       '@emnapi/core': 1.9.2
       '@emnapi/runtime': 1.9.2
-      '@napi-rs/wasm-runtime': 1.1.4(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)
+      '@napi-rs/wasm-runtime': 1.1.5(@emnapi/core@1.9.2)(@emnapi/runtime@1.9.2)
     dev: true
     optional: true
 
@@ -1372,8 +1372,8 @@ packages:
       vite: 8.0.8(@types/node@20.0.0)
     dev: true
 
-  /@tybys/wasm-util@0.10.1:
-    resolution: {integrity: sha512-9tTaPJLSiejZKx+Bmog4uSubteqTvFrVrURwkmHixBo0G4seD0zUxp98E1DzUBJxLQ3NPwXrGKDiVjwx/DpPsg==}
+  /@tybys/wasm-util@0.10.2:
+    resolution: {integrity: sha512-RoBvJ2X0wuKlWFIjrwffGw1IqZHKQqzIchKaadZZfnNpsAYp2mM0h36JtPCjNDAHGgYez/15uMBpfGwchhiMgg==}
     requiresBuild: true
     dependencies:
       tslib: 2.8.1
@@ -2508,8 +2508,8 @@ packages:
     engines: {node: '>=0.10.0'}
     dev: true
 
-  /react-router@7.12.0(react-dom@19.1.0)(react@19.1.0):
-    resolution: {integrity: sha512-kTPDYPFzDVGIIGNLS5VJykK0HfHLY5MF3b+xj0/tTyNYL1gF1qs7u67Z9jEhQk2sQ98SUaHxlG31g1JtF7IfVw==}
+  /react-router@7.15.1(react-dom@19.1.0)(react@19.1.0):
+    resolution: {integrity: sha512-R8rl9HhgikFYoPJymnUtPXWbnDb3oget6lQnfIoupbt61aT9aOhRkDsY2XRhZRyX1Z/8a5sL74fXmFNm3NRK5A==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       react: '>=18'
